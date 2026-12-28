@@ -1,8 +1,5 @@
-streamlit
+gradio>=6,<7
 pandas
-numpy
-plotly
-scikit-learn
-supabase
-joblib
-openpyxl
+openpyxl>=3.1.5
+spaces
+requests
